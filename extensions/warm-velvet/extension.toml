@@ -1,0 +1,7 @@
+id = "warm-velvet"
+name = "Warm Velvet"
+version = "0.0.1"
+schema_version = 1
+authors = ["Jose Antonio Fernández García"]
+description = "Warm Velvet - A highly accessible, cozy dark theme"
+repository = "https://github.com/your-name/my-zed-extension"
